@@ -57,6 +57,7 @@ Made with Electron.
 
 ###### Other
 
+- [AI Workdeck](https://github.com/zeweihan/aiworkdeck) - Open-source AI-native workspace for legal and document-heavy workflows. Local-first (Ollama + on-disk storage), OCR, due-diligence risk flagging, evidence-chain management, and a plugin marketplace.
 - [Git-it](https://github.com/jlord/git-it-electron) - Teaches you Git and GitHub.
 - [Caprine](https://github.com/sindresorhus/caprine) - Unofficial Facebook Messenger app.
 - [Simplenote](https://github.com/Automattic/simplenote-electron) - Note keeper.
